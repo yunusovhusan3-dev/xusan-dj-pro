@@ -1,4 +1,4 @@
-name: Build XUSAN DJ PRO APKname: Build XUSAN DJ PRO APK
+name: Build XUSAN DJ PRO APK
 
 'on':
   workflow_dispatch:
@@ -28,4 +28,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: XUSAN-DJ-PRO-APK
-          path: app/build/outputs/apk/debug/app-debug.apkoutputs/apk/debug/app-debug.apk
+          path: app/build/outputs/apk/debug/app-debug.apk
